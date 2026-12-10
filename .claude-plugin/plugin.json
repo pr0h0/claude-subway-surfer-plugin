@@ -1,0 +1,6 @@
+{
+  "name": "brainrot",
+  "version": "0.1.0",
+  "description": "Turn Claude's last response into a narrated, captioned gameplay-background video (TTS + ffmpeg). Optional auto mode renders after every response.",
+  "author": { "name": "pr0h0" }
+}

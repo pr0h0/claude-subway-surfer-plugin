@@ -1,0 +1,5 @@
+{
+  "name": "brainrot-local",
+  "owner": { "name": "pr0h0" },
+  "plugins": [{ "name": "brainrot", "description": "Response -> narrated gameplay video", "source": "./" }]
+}
