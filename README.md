@@ -9,7 +9,7 @@ pipx install edge-tts              # best voice (online); falls back to piper / 
 ```
 In Claude Code:
 ```
-/plugin marketplace add /home/pr0h0/Projects/claude-subway-surfer-plugin
+/plugin marketplace add pr0h0/claude-subway-surfer-plugin
 /plugin install brainrot@brainrot-local
 ```
 
